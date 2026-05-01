@@ -1,0 +1,8 @@
+services:
+  bac-lab:
+    build: .
+    container_name: bac-cwe306-lab
+    ports:
+      - "3000:3000"
+    environment:
+      - JWT_SECRET=lab-super-secret

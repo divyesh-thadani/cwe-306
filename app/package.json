@@ -1,0 +1,16 @@
+{
+  "name": "bac-cwe306-lab",
+  "version": "1.0.0",
+  "description": "Beginner-to-intermediate BAC/BOLA + CWE-306 lab",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "morgan": "^1.10.0",
+    "uuid": "^9.0.1"
+  }
+}
